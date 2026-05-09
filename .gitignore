@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+data/demo_db/
+data/camera_db/
+data/camera_debug/
+data/openclip_faiss_db*/
